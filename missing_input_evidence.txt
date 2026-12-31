@@ -1,0 +1,1 @@
+V02: input_b is blank. Validation rejects the incomplete vector. No default value is substituted.

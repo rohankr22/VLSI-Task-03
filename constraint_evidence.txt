@@ -1,0 +1,1 @@
+V03: input_a=2. Valid domain is binary {0,1}; validation rejects the out-of-range value.
